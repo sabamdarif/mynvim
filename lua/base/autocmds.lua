@@ -18,7 +18,7 @@ au({ "FocusGained", "TermClose", "TermLeave" }, {
 au("TextYankPost", {
     group = augroup("highlight_yank"),
     callback = function()
-        vim.hl.on_yank()
+        vim.hl.hl_op()
     end,
 })
 
